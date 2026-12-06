@@ -46,4 +46,3 @@ Allow: /
 User-agent: YisouSpider
 Allow: /
 
-Sitemap: https://aeo-demo-healthcare.vercel.app/sitemap.xml
